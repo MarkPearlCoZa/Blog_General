@@ -5,7 +5,7 @@ tags:
 category: General
 ---
 
-At my current organisation, we went from 70 people in Engineering in Nov 2019 to just over 200 people in 2023i. That's a growth of 134 people in 48 months or adding four new people to our Engineering group every month for three years.
+At my current organisation, we went from 70 people in Engineering in Nov 2019 to just over 200 people in 2023. That's a growth of 134 people in 48 months or adding four new people to our Engineering group every month for three years.
 
 I had the privilege of having a front-row view of this growth, joining as a Principal Engineer and moving into the Head of Engineering role in mid-2020.
 

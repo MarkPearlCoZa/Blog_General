@@ -9,7 +9,7 @@ At MYOB we've been improving our graduate programme for software developers. Tod
 
 ## Some background
 
-For the last two years I've been guiding our graduate software developer academy at MYOB. The academy is where we employ less experienced software practitioners and through a structured learning and mentorship programme intentionally grow their capability. I cover a bit around the evolution of the structure of the programme in a [previous post](http://blog.markpearl.co.za/Evolving-graduate-programme-for-software-developers). In this post I'm going to share some insights I've gained around a form of mentorship I call technical mentorship.
+For the last two years I've been guiding our graduate software developer academy at MYOB. The academy is where we employ less experienced software practitioners and through a structured learning and mentorship programme intentionally grow their capability. I cover a bit around the evolution of the structure of the programme in a [previous post](https://blog.markpearl.co.za/Evolving-graduate-programme-for-software-developers). In this post I'm going to share some insights I've gained around a form of mentorship I call technical mentorship.
 
 ## Mentoring software developers
 
@@ -64,7 +64,7 @@ Some of the techniques I've seen include:
 
 ## How do we get better at it
 
-So how do we get better at it? I going to share a handful of things I've learned over the last two years. I am going to focus around things specifically for technical mentoring in the graduate developer space, I've made a [separate post](http://blog.markpearl.co.za/General-mentoring-suggestions) around things you can do to get better at mentoring in general.
+So how do we get better at it? I going to share a handful of things I've learned over the last two years. I am going to focus around things specifically for technical mentoring in the graduate developer space, I've made a [separate post](https://blog.markpearl.co.za/General-mentoring-suggestions) around things you can do to get better at mentoring in general.
 
 ### Adjust your approach depending on their skill level
 

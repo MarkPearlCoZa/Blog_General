@@ -11,7 +11,7 @@ Breaking old habits of having to touch hardware to solve your problem can be tou
 
 #### Stay engaged
 
-Strong mobbing keeps you engaged - I've written about this before, for an example of why a mob doesn't stay engaged read my post on "[Staying engaged while mobbing](http://blog.markpearl.co.za/Staying-Engaged-when-Mobbing).
+Strong mobbing keeps you engaged - I've written about this before, for an example of why a mob doesn't stay engaged read my post on "[Staying engaged while mobbing](https://blog.markpearl.co.za/Staying-Engaged-when-Mobbing).
 
 #### Tackle one idea at a time
 

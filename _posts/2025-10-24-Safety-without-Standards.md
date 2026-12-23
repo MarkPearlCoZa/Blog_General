@@ -34,4 +34,4 @@ Not physically, but mentally.
 Trust erodes, frustration builds, and the team quietly disengages.
 
 We’d never let someone drive a forklift without standards.
-Why do we let people drive conversations, feedback, and culture that way?uu
+Why do we let people drive conversations, feedback, and culture that way?

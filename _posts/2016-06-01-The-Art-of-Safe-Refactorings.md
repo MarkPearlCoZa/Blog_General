@@ -30,4 +30,4 @@ In spite of these challenges, in the 3 days that Janco and I worked together, we
 
 In an effort to share some of the safe refactoring patterns that we used in the 3 day refactoring bonanza, I am going to do a series of blog posts about safe refactoring patterns. The series will be Resharper dependent, but I believe these patterns transcend a particular tool and could be used with other refactoring tools.
 
-With that, feel free to continue to the first safe refactoring pattern called ['Move Instance Method Pattern'](http://blog.markpearl.co.za/Safe-Refactorings-Pattern-Move-Method-Instance/).  
+With that, feel free to continue to the first safe refactoring pattern called ['Move Instance Method Pattern'](https://blog.markpearl.co.za/Safe-Refactorings-Pattern-Move-Method-Instance/).  

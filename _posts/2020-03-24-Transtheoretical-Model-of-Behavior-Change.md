@@ -72,7 +72,7 @@ category: Process
 
 ## Other change models
 
-[Adkar](http://blog.markpearl.co.za/Adkar-Model)  
+[Adkar](https://blog.markpearl.co.za/Adkar-Model)  
 
 ## References
 

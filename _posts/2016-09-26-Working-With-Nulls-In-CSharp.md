@@ -28,7 +28,7 @@ What happens if we forget to check for magic numbers values for age and we happe
 
 ### Passing and returning nulls
 
-I'm a fan of the book [Clean Code](http://blog.markpearl.co.za/Clean-Code) - if you haven't read it I recommend you do. In Clean Code the author suggests two things regarding nulls:
+I'm a fan of the book [Clean Code](https://blog.markpearl.co.za/Clean-Code) - if you haven't read it I recommend you do. In Clean Code the author suggests two things regarding nulls:
 
 - Do not write methods that return null   
 - Do not pass null values in to your methods   

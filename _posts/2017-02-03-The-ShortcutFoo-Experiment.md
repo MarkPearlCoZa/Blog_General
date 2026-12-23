@@ -10,7 +10,7 @@ Over the last 2 months we tried an experiment in my team to improve our muscle m
 
 ## How do it work?
 
-The experiment was marketed as an internal team challenge - we called it the [ShortCutFoo Challenge](http://blog.markpearl.co.za/ShortcutFoo-Challenge). The basic idea was that everybody participating put $10 in th pot. Participants would then have during the week to practice using ShortcutFoo. On the Friday we would challenge each other using the 'Fight the Friend' feature; at the end of two months a champion would be crowned. 
+The experiment was marketed as an internal team challenge - we called it the [ShortCutFoo Challenge](https://blog.markpearl.co.za/ShortcutFoo-Challenge). The basic idea was that everybody participating put $10 in th pot. Participants would then have during the week to practice using ShortcutFoo. On the Friday we would challenge each other using the 'Fight the Friend' feature; at the end of two months a champion would be crowned. 
 
 ## So, how did the experiment go?
 

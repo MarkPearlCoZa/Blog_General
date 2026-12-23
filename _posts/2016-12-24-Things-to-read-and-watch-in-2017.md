@@ -5,14 +5,14 @@ tags:
 category: General
 ---
 
-[See 2018's Things to read and watch](http://blog.markpearl.co.za/Things-to-watch-in-2018)  
-[See 2016's Things to read and watch](http://blog.markpearl.co.za/Things-To-Read-And-Watch-in-2016)  
+[See 2018's Things to read and watch](https://blog.markpearl.co.za/Things-to-watch-in-2018)  
+[See 2016's Things to read and watch](https://blog.markpearl.co.za/Things-To-Read-And-Watch-in-2016)  
 
 Each year I put a list of things I believe are worth reading and watching in the year. Here is my list for 2017.
 
 #### General Videos  
 
-- [Seeing Spaces by Bret Victor](https://vimeo.com/97903574), [see notes](http://blog.markpearl.co.za/Seeing-Spaces)  
+- [Seeing Spaces by Bret Victor](https://vimeo.com/97903574), [see notes](https://blog.markpearl.co.za/Seeing-Spaces)  
 - [8th Lights Video on Craftmanship](https://www.youtube.com/watch?v=VZkuMJZx-6o)  
 - [We are Pluralsight - 2 rules of the company](https://www.youtube.com/watch?v=9KylNaaesM4)  
 
@@ -41,8 +41,8 @@ Each year I put a list of things I believe are worth reading and watching in the
 - [Patterns of Effective Teams by Dan North at Goto 2017](https://www.youtube.com/watch?v=lvs7VEsQzKY&t=800s)  
 - [Continous Retrospectives by Linda Rising at Goto 2016](https://www.youtube.com/watch?v=kJBKYAVZf6o)  
 - [Creating space to be awesome by Meri Williams](https://www.infoq.com/presentations/science-people-management)  
-- [Systems Thinking by Peter Senge](https://www.youtube.com/watch?v=su4dDeKQZ80), [see notes](http://blog.markpearl.co.za/Systems-thinking-by-Peter-Senge)  
-- [5 Dysfunctions of a team by Patrick Lencioni](https://www.youtube.com/watch?v=w42Sfbh91vU), [see notes](http://blog.markpearl.co.za/5-dysfunctions-of-a-team-notes)  
+- [Systems Thinking by Peter Senge](https://www.youtube.com/watch?v=su4dDeKQZ80), [see notes](https://blog.markpearl.co.za/Systems-thinking-by-Peter-Senge)  
+- [5 Dysfunctions of a team by Patrick Lencioni](https://www.youtube.com/watch?v=w42Sfbh91vU), [see notes](https://blog.markpearl.co.za/5-dysfunctions-of-a-team-notes)  
 - [Psychological Safety & High Performance by Joshua Kerievsky](https://vimeo.com/242220757)  
 - [The Trick To Surviving A High-Stakes, High-Pressure Job? Try A Checklist](https://www.npr.org/2017/10/30/559996276/the-trick-to-surviving-a-high-stakes-high-pressure-job-try-a-checklist)  
 
@@ -57,7 +57,7 @@ Each year I put a list of things I believe are worth reading and watching in the
 - [Software Craftmanship - Sandro Macuso](https://www.youtube.com/watch?v=9OhXqBlCmrM)  
 - [XP at 20 - Kent Beck](https://www.youtube.com/watch?v=cGuTmOUdFbo)  
 - [Explaining Agile - Martin Fowler and Neal Ford](https://www.youtube.com/watch?v=GE6lbPLEAzc)  
-- [Managing a managerless project - Fred George](https://www.youtube.com/watch?v=Zop0wTPrbk8), [see notes](http://blog.markpearl.co.za/Managing-Manager-less-Processes-by-Fred-George)  
+- [Managing a managerless project - Fred George](https://www.youtube.com/watch?v=Zop0wTPrbk8), [see notes](https://blog.markpearl.co.za/Managing-Manager-less-Processes-by-Fred-George)  
 - [Agile is dead - Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)  
 - [Rethinking the Developer Career Path - Randall Koutnik at The Lead Developer UK 2017](https://www.youtube.com/watch?v=yIPbE7BssOs&index=14)  
 

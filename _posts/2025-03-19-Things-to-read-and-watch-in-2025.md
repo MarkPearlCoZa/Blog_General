@@ -4,8 +4,8 @@ title: Things to read and watch in 2025
 tags: 
 category: General
 ---
-[See 2026's Things to read and watch](http://blog.markpearl.co.za/Things-to-read-and-watch-in-2026)  
-[See 2024's Things to read and watch](http://blog.markpearl.co.za/Things-to-read-and-watch-in-2024)  
+[See 2026's Things to read and watch](https://blog.markpearl.co.za/Things-to-read-and-watch-in-2026)  
+[See 2024's Things to read and watch](https://blog.markpearl.co.za/Things-to-read-and-watch-in-2024)  
 
 [Fighting compliance trolls killing platform engineering](https://platformengineering.org/blog/fighting-compliance-trolls-killing-platform-engineering)  
 [Why Platform Engineers Need to think like Product Managers](https://www.syntasso.io/post/why-platform-engineers-need-to-think-like-product-managers)  

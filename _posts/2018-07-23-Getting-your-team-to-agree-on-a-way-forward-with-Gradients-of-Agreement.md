@@ -19,7 +19,7 @@ This left me with a dilemma, I wanted everyone in the team to feel heard and inv
 
 Looking back at how we were handling the approval process I believe I was treating it all wrong. I was seeing the "do you want to bring this person into the team" as a "yes/no" answer when in actual fact it wasn't as clean cut as that.
 
-Post being in the team I've come across a book called the "[Facilitator's Guide to Participatory Decision Making](http://blog.markpearl.co.za/Facilitators-Guide-to-Participatory-Decision-Making)" which has introduced me to several powerful tools for participatory decision making. One of these tools I believe would have solved my dilemma of getting a yes/no from my team on these critical team decisions---it's called the "Gradient's of Agreement" chart.
+Post being in the team I've come across a book called the "[Facilitator's Guide to Participatory Decision Making](https://blog.markpearl.co.za/Facilitators-Guide-to-Participatory-Decision-Making)" which has introduced me to several powerful tools for participatory decision making. One of these tools I believe would have solved my dilemma of getting a yes/no from my team on these critical team decisions---it's called the "Gradient's of Agreement" chart.
 
 <img class="img-responsive" alt="Gradients of Agreement" src="{{ site.url }}/assets/images/Gradients-of-Agreement.png">  
 
@@ -27,4 +27,4 @@ The way it works is each person in the team nominates their level of agreement t
 
 Next time you ask your team for a yes/no for a critical decision try it!
 
-To see Sam Kaner, author of the "Facilitator's Guide to Participatory Decision Making" [explain the concept watch this snippet](https://youtu.be/IahN-XGwvoA) or if you have more time on your hands watch the [full talk from my notes on the talk post](http://blog.markpearl.co.za/Participatory-Decision-Making-in-Multi-Stakeholder-Collaboration-by-Sam-Kaner).
+To see Sam Kaner, author of the "Facilitator's Guide to Participatory Decision Making" [explain the concept watch this snippet](https://youtu.be/IahN-XGwvoA) or if you have more time on your hands watch the [full talk from my notes on the talk post](https://blog.markpearl.co.za/Participatory-Decision-Making-in-Multi-Stakeholder-Collaboration-by-Sam-Kaner).

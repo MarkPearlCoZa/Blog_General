@@ -12,5 +12,5 @@ I am stealing a quote from the authors of "The Art of Scalability" that resonate
 
 > The way in which a mission is accomplished is every bit as important as the actual accomplishment of the mission.
 
-If you want to know more about what is important to me in the "how", see my [personal core values](http://blog.markpearl.co.za/FIGS-COMPETE).  
+If you want to know more about what is important to me in the "how", see my [personal core values](https://blog.markpearl.co.za/FIGS-COMPETE).  
 

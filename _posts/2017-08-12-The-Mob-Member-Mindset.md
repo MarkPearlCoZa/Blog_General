@@ -4,7 +4,7 @@ title: The Mob Member Mindset
 tags: Collaboration  
 category: General
 ---
-The following was inspired by [Pair Programming Illuminated](http://blog.markpearl.co.za/Pair-Programming-Illuminated-by-Williams-and-Kessler)  
+The following was inspired by [Pair Programming Illuminated](https://blog.markpearl.co.za/Pair-Programming-Illuminated-by-Williams-and-Kessler)  
 
 When you are in the mob...
 
