@@ -1,10 +1,26 @@
 ---
 layout: page
-title: Software Development
-tagline: my thoughts and comments
+title: Blog Posts
 ---
 {% include menu_placeholder %}
 {% include setup %}
+
+{% if paginator.page == 1 %}
+<div class="home-intro">
+  <p class="lead">Welcome. I'm Mark, VP Engineering at Serko in Auckland. Here I share lessons on leading engineering teams, scaling organisations, and working better together.</p>
+</div>
+
+<div class="start-here well">
+  <h2>Start here</h2>
+  <ul>
+    <li><a href="{{ BASE_PATH }}/Broadcast-Triage-is-Organisationally-Expensive-and-Ineffective">Broadcast Triage is Organisationally Expensive and Ineffective</a> — why sending work to everyone means nobody owns it, and what that costs a growing organisation.</li>
+    <li><a href="{{ BASE_PATH }}/Fan-Out-Work-Risks-and-Strategies">Fan Out Work - Understanding the Risks and High Level Strategies for Prevention</a> — how one team's change can create unplanned work for many others, and how to reduce it.</li>
+    <li><a href="{{ BASE_PATH }}/Growing-from-70-people-to-200-in-48-months">Growing from 70 people to 200 in 48 months</a> — headline lessons from watching an engineering group nearly triple in four years.</li>
+    <li><a href="{{ BASE_PATH }}/People-and-Results-Centric-Leadership">People and Results Centric Leadership</a> — why good leadership has to care about people and performance, not just one of them.</li>
+    <li><a href="{{ BASE_PATH }}/Getting-the-best-of-everyone-into-all-the-code-using-mob-programming">Getting the best of everyone into all the code using mob programming</a> — the collaborative practice behind my book.</li>
+  </ul>
+</div>
+{% endif %}
 
 <!-- Pagination Posts -->
 <div class="posts">
@@ -49,4 +65,4 @@ tagline: my thoughts and comments
 {% endif %}
 
 <br>
-<strong><a href="{{ BASE_PATH }}/general/all/">See all posts by category...</a></strong>
+<strong><a href="{{ BASE_PATH }}/archive/">See all posts in the archive...</a></strong>

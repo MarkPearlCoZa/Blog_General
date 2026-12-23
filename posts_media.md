@@ -1,12 +1,13 @@
 ---
 layout: page
-title: Software Development
-tagline: my thoughts and comments
+title: Media
 permalink: /media/
 category: Media
 ---
 {% include menu_placeholder %}
 {% include setup %}
+
+<h1>Media</h1>
 
 {% assign alphabeticalPosts = site.posts | sort:"title" %}
 

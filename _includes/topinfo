@@ -6,4 +6,5 @@
     <li><a href="https://www.linkedin.com/in/markpearl/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
     <li><a href="http://videos.MarkPearl.co.za" target="_blank"><i class="fa fa-youtube"></i></a></li>
     </ul>
+    {% include bio.html %}
 </div>
