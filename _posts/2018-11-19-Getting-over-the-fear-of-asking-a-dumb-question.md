@@ -5,7 +5,7 @@ tags:
 category: General
 ---
 
-I recently wrote about [asking questions](http://blog.markpearl.co.za/Asking-questions). On a similar vein of thought a common characteristic I see with inexperienced professional software developers is the fear to ask the "dumb" question. 
+I recently wrote about [asking questions](https://blog.markpearl.co.za/Asking-questions). On a similar vein of thought a common characteristic I see with inexperienced professional software developers is the fear to ask the "dumb" question. 
 
 What I've found is usually not asking the question is worse than asking it. For instance, I remember having a graduate developer in my team once who rarely said anything in team discussions but kept a notebook and would regularly write things down in them. On some probing I discovered he was writing down key words from conversations and then staying up all night researching those topics so he could become an "expert" in them.  The problem with this approach was many of the topics were fringe topics that you didn't need to have an in depth knowledge on - his nights were being wasted away on learning the wrong things. What was taking many hours of researching on his own could have been accelerated by a 2 minute conversation at the whiteboard with someone who had knowledge in that area and was aware of the blind spots he had!
 

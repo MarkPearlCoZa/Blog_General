@@ -5,7 +5,7 @@ tags:
 category: General
 ---
 
-[See 2025's Things to read and watch](http://blog.markpearl.co.za/Things-to-read-and-watch-in-2025)  
+[See 2025's Things to read and watch](https://blog.markpearl.co.za/Things-to-read-and-watch-in-2025)  
 
 [The future of software engineering - Google](https://youtu.be/2n41YjR5QfU)    
 [Building 10x Organizations in Engineering](https://vimeo.com/1194496048)  

@@ -5,8 +5,8 @@ tags:
 category: General
 ---
 
-[See 2022's Things to read and watch](http://blog.markpearl.co.za/Things-to-read-or-watch-in-2022)  
-[See 2020's Things to read and watch](http://blog.markpearl.co.za/Things-to-watch-in-2020)  
+[See 2022's Things to read and watch](https://blog.markpearl.co.za/Things-to-read-or-watch-in-2022)  
+[See 2020's Things to read and watch](https://blog.markpearl.co.za/Things-to-watch-in-2020)  
 
 ## General Problem Solving
 

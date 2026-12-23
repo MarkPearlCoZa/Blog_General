@@ -4,7 +4,7 @@ title: Engineer titles in plain english
 tags: 
 category: General
 ---
-I came across this on [LinkedIn](https://www.linkedin.com/posts/pedrogilcarvalho_engineering-roles-in-plain-english-junior-activity-7287838754168328193-Zy2J/)  nd it was too good to let it get lost in the internet.
+I came across this on [LinkedIn](https://www.linkedin.com/posts/pedrogilcarvalho_engineering-roles-in-plain-english-junior-activity-7287838754168328193-Zy2J/) and it was too good to let it get lost in the internet.
 
 Here are some Engineering roles, in plain English:
 

@@ -200,7 +200,7 @@ The prototype had a nice solid heavy feel to it. It wasn't overly heavy, but if 
 
 #### Easy Transition
 
-Because the UHK does not have any major changes with regards to the thumb keys vs. pinky keys, someone used to a traditional keyboard layout who transitions to the UHK will have a much quicker and easier transition than what I had with the ErgoDox or the Kinesis (I wrote a post about the [pain I had transitioning to the Kinesis](http://blog.markpearl.co.za/Frustrations-In-Learning)) - this is really great for 99% of developers. For me however it is the biggest concern - once you have gone through the pain of learning the Kinesis / ErgoDox layout and are reaping the benefits, you don't really want to go back.  
+Because the UHK does not have any major changes with regards to the thumb keys vs. pinky keys, someone used to a traditional keyboard layout who transitions to the UHK will have a much quicker and easier transition than what I had with the ErgoDox or the Kinesis (I wrote a post about the [pain I had transitioning to the Kinesis](https://blog.markpearl.co.za/Frustrations-In-Learning)) - this is really great for 99% of developers. For me however it is the biggest concern - once you have gone through the pain of learning the Kinesis / ErgoDox layout and are reaping the benefits, you don't really want to go back.  
 
 #### Can be used split or joined
 

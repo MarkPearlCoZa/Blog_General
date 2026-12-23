@@ -9,6 +9,6 @@ category: Misc
 
 #### I Am Second
 
-[I am second videos](http://blog.markpearl.co.za/Self-Control)  
+[I am second videos](https://blog.markpearl.co.za/Self-Control)  
 
 

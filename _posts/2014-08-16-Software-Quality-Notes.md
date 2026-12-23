@@ -6,7 +6,7 @@ category: Misc
 ---
 #### Technical Debt 
 
-I've moved my notes from this page to their own page - see [technical debt notes](http://blog.markpearl.co.za/Technical-Debt-Notes).
+I've moved my notes from this page to their own page - see [technical debt notes](https://blog.markpearl.co.za/Technical-Debt-Notes).
 
 #### Software Defect 
 

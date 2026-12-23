@@ -19,9 +19,9 @@ Following community recommendations, I switched to Zigbee2MQTT, which required:
 
 ## Configuring the Blind Motor
 
-Zigbee2MQTT allowed more granular controls, but figuring out how to configure the bling motor was tricky. Online advice (from ChatGPT) was too generic.
+Zigbee2MQTT allowed more granular controls, but figuring out how to configure the blind motor was tricky. Online advice (from ChatGPT) was too generic.
 
-Eventually, I found the printed instruction manual that came with the bling motor, which helped me:
+Eventually, I found the printed instruction manual that came with the blind motor, which helped me:
 *	Reverse the motor direction by publishing a message via Home Assistant’s Developer Tools.
 *	Note: The menu option once called “Services” is now labeled “Actions.” You’ll need to use mqtt.publish and include a correctly formatted JSON payload (ChatGPT helped me format this).
 
@@ -52,11 +52,11 @@ Home Assistant doesn’t support setting the upper, lower, or middle limits dire
 
 Once configured, Home Assistant respected the limits when issuing open/close commands via Zigbee2MQTT.
 
-## Orignal Manual
+## Original Manual
 
 <img class="img-responsive" alt="ZM25T Manual Page 1" src="{{ site.url }}/assets/images/20250721-ZM25T-Manual-Page-1.JPG">
 
-<img class="img-responsive" alt="ZM25T Manual Page 2" src="{{ site.url }}/assets/images/20250721-ZM25T-Manual-Page-1.JPG">
+<img class="img-responsive" alt="ZM25T Manual Page 2" src="{{ site.url }}/assets/images/20250721-ZM25T-Manual-Page-2.JPG">
 
 I’ve attached the relevant MQTT configuration payload, remote control steps, and a copy of the manual below for anyone trying the same thing.
 

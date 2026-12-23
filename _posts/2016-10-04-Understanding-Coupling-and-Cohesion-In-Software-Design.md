@@ -9,9 +9,9 @@ In software most conversations regarding design have a foundation based on the c
 
 Recently I heard two great talk's that made mention of the concepts of coupling and cohesion that I would recommend everyone watch. 
 
-The first talk was by [Kent Beck on Software Design](http://blog.markpearl.co.za/Software-Design-Why-When-How) in 2014 where he briefly explains how he understands the concept of coupling. 
+The first talk was by [Kent Beck on Software Design](https://blog.markpearl.co.za/Software-Design-Why-When-How) in 2014 where he briefly explains how he understands the concept of coupling. 
 
-The second talk was done by [Kevlin Henney on the topic of SOLID Deconstruction](http://blog.markpearl.co.za/SOLID-Deconstruction) in 2016 where Kevlin elaborates on the concept of cohesion.
+The second talk was done by [Kevlin Henney on the topic of SOLID Deconstruction](https://blog.markpearl.co.za/SOLID-Deconstruction) in 2016 where Kevlin elaborates on the concept of cohesion.
 
 In putting Kent's and Kevlin's explanations together I have used the term "segment of code". For your language paradigm of choice (Object Oriented, Functional, etc.) replace this phrase with whatever construct makes the most sense to you (class, method, module, etc.)
 
@@ -41,5 +41,5 @@ Well, these two gems really helped me understand coupling and cohesion better. I
 
 #### References
 
-- [Software Design - Why, When & How by Kent Beck](http://blog.markpearl.co.za/Software-Design-Why-When-How)  
-- [SOLID Deconstruction by Kevlin Henney](http://blog.markpearl.co.za/SOLID-Deconstruction)  
+- [Software Design - Why, When & How by Kent Beck](https://blog.markpearl.co.za/Software-Design-Why-When-How)  
+- [SOLID Deconstruction by Kevlin Henney](https://blog.markpearl.co.za/SOLID-Deconstruction)  

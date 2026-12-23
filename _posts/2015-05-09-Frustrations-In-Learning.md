@@ -45,7 +45,7 @@ Making the transition was hard, but it was totally worth it:
 
 So why am I no longer using the Kinesis? 
 
-Don't get me wrong, the Kinesis was a step forward from the Steel Series however there were a few itches it didn't scratch. For why I moved to the ErgoDox and a run down of both keyboards read my post on the [Ultimate Developer Keyboard](http://blog.markpearl.co.za/Ultimate-Developer-Keyboard).
+Don't get me wrong, the Kinesis was a step forward from the Steel Series however there were a few itches it didn't scratch. For why I moved to the ErgoDox and a run down of both keyboards read my post on the [Ultimate Developer Keyboard](https://blog.markpearl.co.za/Ultimate-Developer-Keyboard).
 
 #### Was the transition from the Steel Series to the Kinesis a waste?
 
@@ -69,7 +69,7 @@ I cannot imagine a world where I don't have a keyboard like the one I have now. 
 
 I spoke to several developers who had the same issues as mine before I attempted changing keyboards. I also watched several youtube reviews from developers on various keyboards. Their feedback gave me hope. They had been down the same road that I was going through, had similar challenges and had succeeded. 
 
-It is important that you relate to and trust the people you speak to for advice. For software companies that are trying to change, I feel a practice like [Team Tourism](http://blog.markpearl.co.za/Team-Tourism) is very important. Try it!  
+It is important that you relate to and trust the people you speak to for advice. For software companies that are trying to change, I feel a practice like [Team Tourism](https://blog.markpearl.co.za/Team-Tourism) is very important. Try it!  
 
 #### You gain deep insights from doing
 

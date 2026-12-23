@@ -4,8 +4,8 @@ title: Things to watch in 2018
 tags: 
 category: General
 ---
-[See 2019's Things to read and watch](http://blog.markpearl.co.za/Things-to-watch-in-2019)  
-[See 2017's Things to read and watch](http://blog.markpearl.co.za/Things-to-read-and-watch-in-2017)  
+[See 2019's Things to read and watch](https://blog.markpearl.co.za/Things-to-watch-in-2019)  
+[See 2017's Things to read and watch](https://blog.markpearl.co.za/Things-to-read-and-watch-in-2017)  
 
 Each year I put a list of things I believe are worth reading and watching in the year. Here is my list for 2018.
 
@@ -19,7 +19,7 @@ Each year I put a list of things I believe are worth reading and watching in the
 
 #### Collaboration Videos
 
-- [Participatory Decision Making in Multi-Stakeholder Collaboration by Sam Kaner](https://www.youtube.com/watch?v=P2OETQWfLro), [see notes](http://blog.markpearl.co.za/Participatory-Decision-Making-in-Multi-Stakeholder-Collaboration-by-Sam-Kaner)  
+- [Participatory Decision Making in Multi-Stakeholder Collaboration by Sam Kaner](https://www.youtube.com/watch?v=P2OETQWfLro), [see notes](https://blog.markpearl.co.za/Participatory-Decision-Making-in-Multi-Stakeholder-Collaboration-by-Sam-Kaner)  
 
 #### General Development Videos
 

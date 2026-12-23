@@ -63,6 +63,6 @@ Everything (security, scalability, etc.) is a feature except for maintainability
 [Ward Cunningham explaining Debt Metaphor on YouTube](https://www.youtube.com/watch?v=pqeJFYwnkjE)  
 [Shims, Jigs and Other Woodworking Concepts to Conquer Technical Debt](http://firstround.com/review/shims-jigs-and-other-woodworking-concepts-to-conquer-technical-debt/)  
 [Are bugs technical debt](http://programmers.stackexchange.com/questions/207060/are-bugs-part-of-technical-debt)  
-[The Technical Debt Trap by Doc Martin](http://blog.markpearl.co.za/The-Technical-Debt-Trap)   
+[The Technical Debt Trap by Doc Martin](https://blog.markpearl.co.za/The-Technical-Debt-Trap)   
 [Toward a Galvanizing Definition of Technical Debt](https://michaelfeathers.silvrback.com/toward-a-galvanizing-definition-of-technical-debt)  
 [Technical Debt Wheel of Fortune](https://goodenoughsoftware.net/2016/11/30/wheel-of-technical-debt/)  

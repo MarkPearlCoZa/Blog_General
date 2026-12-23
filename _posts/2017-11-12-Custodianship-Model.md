@@ -29,4 +29,4 @@ What attributes do we need to have in place to be custodian ready in the custodi
 
 #### References
 
-[See custodianship of code repositories](http://blog.markpearl.co.za/Custodianship-of-code-repositories)  
+[See custodianship of code repositories](https://blog.markpearl.co.za/Custodianship-of-code-repositories)  
