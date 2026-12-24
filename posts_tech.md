@@ -1,12 +1,13 @@
 ---
 layout: page
-title: Software Development
-tagline: my thoughts and comments
+title: Tech
 permalink: /tech/
 category: Tech
 ---
 {% include menu_placeholder %}
 {% include setup %}
+
+<h1>Tech</h1>
 
 {% assign alphabeticalPosts = site.posts | sort:"title" %}
 

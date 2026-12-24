@@ -1,7 +1,6 @@
 ---
 layout: page
-title: Software Development
-tagline: my thoughts and comments
+title: All posts
 permalink: /general/all/
 category: General
 ---

@@ -27,9 +27,11 @@ paginate_path: "/page:num/"
 # Themes are encouraged to use these universal variables 
 # so be sure to set them if your theme uses them.
 #
-title : Mark Pearl on Software
-shorttitle: Mark Pearl on Software
-tagline: An exploration in the art of software development
+title : Mark Pearl - Technology Leader
+shorttitle: Mark Pearl
+tagline: Engineering leadership, growing teams, and building software together
+description: Engineering leadership, growing teams, and building software together
+url: https://blog.markpearl.co.za
 author :
   name : Mark Pearl
   email : MarkPearl@gmail.com

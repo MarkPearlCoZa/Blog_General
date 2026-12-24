@@ -7,7 +7,7 @@
         <li><a href="https://www.linkedin.com/in/markpearl/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
         <li><a href="http://videos.MarkPearl.co.za" target="_blank"><i class="fa fa-youtube"></i></a></li>
         </ul>
-        <p>I've been involved with creating software for most of my life.</p>
+        {% include bio.html %}
     </div>
 </div>
 

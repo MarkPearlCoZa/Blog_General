@@ -10,6 +10,7 @@
     <div class="content">
       {{ content }}
     </div>
+    {% include author_box.html %}
     <hr>
     {% if page.category == 'General' %}
        {% include next_and_previous_category_posts.html %}
