@@ -67,10 +67,6 @@ code {
   margin-bottom: 8px;
 }
 
-.home-tagline {
-  margin-top: 0;
-}
-
 .start-here {
   margin-bottom: 30px;
 }
@@ -108,5 +104,11 @@ code {
     max-width: 36em;
     margin-left: auto;
     margin-right: auto;
+    margin-bottom: 18px;
+  }
+
+  .visible-sm .caption,
+  .visible-xs .caption {
+    margin-bottom: 8px;
   }
 }

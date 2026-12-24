@@ -1,63 +1,34 @@
 <script type="text/javascript">
+(function () {
+  var toggle = document.querySelector('.navbar-toggle');
+  var nav = document.getElementById('navbar');
+  var dropdown = document.querySelector('#topics_menu');
+  var dropdownToggle = dropdown ? dropdown.querySelector('.dropdown-toggle') : null;
 
-$.get( "https://maxcutsoftware.help", function( data ) {
-    $("#codewarspoints").text(data);
-});
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.contains('in');
+      nav.classList.toggle('in', !open);
+      toggle.classList.toggle('collapsed', open);
+      toggle.setAttribute('aria-expanded', String(!open));
+    });
+  }
 
-function createCookie(name,value,days) {
-    if (days) {
-        var date = new Date();
-        date.setTime(date.getTime()+(days*24*60*60*1000));
-        var expires = "; expires="+date.toGMTString();
-    }
-    else var expires = "";
-    document.cookie = name+"="+value+expires+"; path=/";
-}
+  if (dropdown && dropdownToggle) {
+    dropdownToggle.addEventListener('click', function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      var open = dropdown.classList.contains('open');
+      dropdown.classList.toggle('open', !open);
+      dropdownToggle.setAttribute('aria-expanded', String(!open));
+    });
 
-function readCookie(name) {
-    var nameEQ = name + "=";
-    var ca = document.cookie.split(';');
-    for(var i=0;i < ca.length;i++) {
-        var c = ca[i];
-        while (c.charAt(0)==' ') c = c.substring(1,c.length);
-        if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
-    }
-    return null;
-}
-
-function eraseCookie(name) {
-    createCookie(name,"",-1);
-}
-
-$(function(){
-    switch ($("#menu").text()) {
-        case 'General':
-            createCookie("menu","main_posts");
-            break;
-
-        case 'Tech':
-            createCookie("menu","tech_posts");
-            break;
-
-        case 'Soft':
-            createCookie("menu","soft_posts");
-            break;
-
-        case 'Process':
-            createCookie("menu","process_posts");
-            break;
-
-        case 'Media':
-            createCookie("menu","media_posts");
-            break;
-
-        case 'Misc':
-            createCookie("menu","misc_posts");
-            break;
-    }
-
-    var active_menu = readCookie("menu");
-    $("#" + active_menu).addClass('active');
-})
-
+    document.addEventListener('click', function (event) {
+      if (!dropdown.contains(event.target)) {
+        dropdown.classList.remove('open');
+        dropdownToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+})();
 </script>

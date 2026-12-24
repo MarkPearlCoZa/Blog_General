@@ -12,19 +12,19 @@
     </div>
     <div id="navbar" class="collapse navbar-collapse">
       <ul class="nav navbar-nav">
-        <li id="main_posts"><a href="{{ HOME_PATH }}">Blog Posts</a></li>
-        <li id="about_page"><a href="{{ BASE_PATH }}/about/">About</a></li>
-        <li class="dropdown" id="topics_menu">
+        <li id="main_posts"{% if page.url == '/' or page.url contains '/page' %} class="active"{% endif %}><a href="{{ HOME_PATH }}">Blog Posts</a></li>
+        <li id="about_page"{% if page.url == '/about/' or page.url == '/about' %} class="active"{% endif %}><a href="{{ BASE_PATH }}/about/">About</a></li>
+        <li class="dropdown{% if page.url == '/people/' or page.url == '/tech/' or page.url == '/processes/' or page.url == '/media/' %} active{% endif %}" id="topics_menu">
           <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Topics <span class="caret"></span></a>
           <ul class="dropdown-menu">
-            <li><a href="{{ BASE_PATH }}/people/">People</a></li>
-            <li><a href="{{ BASE_PATH }}/tech/">Tech</a></li>
-            <li><a href="{{ BASE_PATH }}/processes/">Processes</a></li>
-            <li><a href="{{ BASE_PATH }}/media/">Media</a></li>
+            <li{% if page.url == '/people/' %} class="active"{% endif %}><a href="{{ BASE_PATH }}/people/">People</a></li>
+            <li{% if page.url == '/tech/' %} class="active"{% endif %}><a href="{{ BASE_PATH }}/tech/">Tech</a></li>
+            <li{% if page.url == '/processes/' %} class="active"{% endif %}><a href="{{ BASE_PATH }}/processes/">Processes</a></li>
+            <li{% if page.url == '/media/' %} class="active"{% endif %}><a href="{{ BASE_PATH }}/media/">Media</a></li>
           </ul>
         </li>
-        <li id="archive_page"><a href="{{ BASE_PATH }}/archive/">Archive</a></li>
-        <li id="talks_page"><a href="{{ BASE_PATH }}/Previous-Talks-Ive-Given">Talks</a></li>
+        <li id="archive_page"{% if page.url == '/archive/' or page.url == '/archive' %} class="active"{% endif %}><a href="{{ BASE_PATH }}/archive/">Archive</a></li>
+        <li id="talks_page"{% if page.url == '/Previous-Talks-Ive-Given' or page.url == '/Previous-Talks-Ive-Given/' %} class="active"{% endif %}><a href="{{ BASE_PATH }}/Previous-Talks-Ive-Given">Talks</a></li>
       </ul>
     </div>
   </div>
